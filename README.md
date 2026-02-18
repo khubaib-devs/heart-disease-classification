@@ -135,7 +135,7 @@ All models implemented with:
 ## 📚 Documentation
 
 For detailed implementation details, hyperparameters, and in-depth analysis, refer to:
-- [Project Report (PDF)](docs/IML_Project_Report_0597.docx)
+- [Project Report](docs/IML_Project_Report_0597.docx)
 - [Jupyter Notebook](notebooks/IML_Final_Project_0597.ipynb)
 
 ## 🛠️ Technologies Used
