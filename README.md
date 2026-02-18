@@ -80,7 +80,8 @@ heart-disease-classification/
 ├── notebooks/
 │   └── IML_Final_Project_0597.ipynb  # Main analysis notebook
 └── docs/
-    └── ML_Project.pdf                # Detailed project report
+    └── IML_Project_Report_0597.docx    # Detailed project report
+    └── ML_Project.pdf                # project document provided by course instructor
 ```
 
 ## 🔬 Methodology
