@@ -112,7 +112,7 @@ All models implemented with:
 
 ## 📈 Key Results
 
-> **Note**: Detailed results, confusion matrices, and model comparisons are available in the [project report](docs/ML_Project.pdf) and the Jupyter notebook.
+> **Note**: Detailed results, confusion matrices, and model comparisons are available in the [project report](docs/IML_Project_Report_0597.docx) and the Jupyter notebook.
 
 ### Model Performance Summary
 | Algorithm | Accuracy | Precision | Recall |
@@ -135,7 +135,7 @@ All models implemented with:
 ## 📚 Documentation
 
 For detailed implementation details, hyperparameters, and in-depth analysis, refer to:
-- [Project Report (PDF)](docs/ML_Project.pdf)
+- [Project Report (PDF)](docs/IML_Project_Report_0597.docx)
 - [Jupyter Notebook](notebooks/IML_Final_Project_0597.ipynb)
 
 ## 🛠️ Technologies Used
