@@ -3,15 +3,13 @@
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.12%2B-orange.svg)](https://www.tensorflow.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.2%2B-F7931E.svg)](https://scikit-learn.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A comprehensive machine learning project comparing multiple classification algorithms to predict heart disease presence using the UCI Cleveland Clinic dataset.
 
 ## 📋 Project Overview
 
-This project implements and compares **6 different machine learning algorithms** for binary classification of heart disease:
+This project implements and compares **5 different machine learning algorithms** for binary classification of heart disease:
 - Logistic Regression (Baseline)
-- K-Nearest Neighbors (KNN)
 - Support Vector Machines (SVM)
 - Decision Trees
 - Random Forest
@@ -95,7 +93,6 @@ heart-disease-classification/
 
 ### 2. Data Preprocessing
 - Feature scaling using StandardScaler
-- One-hot encoding for multi-level categorical variables
 - Train-test split (80/20)
 - PCA for dimensionality reduction (95% variance retention)
 
@@ -118,14 +115,13 @@ All models implemented with:
 > **Note**: Detailed results, confusion matrices, and model comparisons are available in the [project report](docs/ML_Project.pdf) and the Jupyter notebook.
 
 ### Model Performance Summary
-| Algorithm | Accuracy | Precision | Recall | Training Time |
-|-----------|----------|-----------|--------|---------------|
-| Logistic Regression | - | - | - | - |
-| KNN | - | - | - | - |
-| SVM | - | - | - | - |
-| Decision Tree | - | - | - | - |
-| Random Forest | - | - | - | - |
-| Neural Network | - | - | - | - |
+| Algorithm | Accuracy | Precision | Recall |
+|-----------|----------|-----------|--------|
+| Logistic Regression | 78.31 | 79.54 | 79.54 |
+| SVM | 79.5 | 80 | 81.8 | 
+| Decision Tree | 75.9 | 77.2 | 77.2 | 
+| Random Forest | 78.3 | 82.5 | 75 | 
+| Neural Network | 80.72 | 81.82 | 81.82 |
 
 *Run the notebook to see complete results and visualizations.*
 
