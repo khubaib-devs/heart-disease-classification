@@ -134,7 +134,7 @@ All models implemented with:
 - **Feature Importance**: Analysis of which clinical features are most predictive
 - **PCA Impact**: Effect of dimensionality reduction on model performance
 - **Algorithm Comparison**: Trade-offs between accuracy, interpretability, and computational cost
-- **Recommended Model**: [To be determined based on your results]
+- **Recommended Model**: Artificial Neural Network
 
 ## 📚 Documentation
 
@@ -154,8 +154,8 @@ For detailed implementation details, hyperparameters, and in-depth analysis, ref
 ## 📝 Course Information
 
 **Course**: Introduction to Machine Learning  
-**Institution**: [Your University]  
-**Semester**: [Your Semester]  
+**Institution**: University of Central Punjab  
+**Semester**: Fall 2025  
 **Project Type**: Individual Academic Project
 
 ## 📄 License
